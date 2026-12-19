@@ -1,4 +1,4 @@
-# hey, i'm pukapy 👋
+# hey, i'm PukaPy 👋
 
 i write code for fun, break things on purpose, and open-source whatever survives.
 
